@@ -6,12 +6,11 @@ A SystemVerilog/UVM verification environment for the ARM CMSDK AHB to ABP Asychr
 
 ```text
 agents/       AHB and APB UVM agents
-rtl/          AHB-to-APB bridge RTL
+rtl/          AHB-to-APB bridge RTL (not upploaded)
 scripts/      Simulation and waveform/coverage scripts
 tb/           Testbench top, environment, scoreboard, assertions
 tests/        Directed and virtual-sequence test scenarios
-docs/coverage/ QuestaSim HTML coverage report
-docs   Testbench and scoreboard architecture diagrams and coverage file
+docs          Testbench and scoreboard architecture diagrams
 Makefile      Compile, run, multiple test ,and coverage targets
 ```
 
@@ -73,7 +72,7 @@ The verification plan covers reset behavior, AHB-to-APB transaction translation,
 
 ## Results
 
-The committed QuestaSim 2021.1 coverage report was generated on **12 October 2026**. Its reported snapshot is:
+Coverage report snapshot:
 
 | Metric | Result |
 |---|---:|
